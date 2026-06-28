@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>מסמך חזון CoinBFF</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.3/font/bootstrap-icons.css" rel="stylesheet">
+    <style>
+        body { 
+            font-family: 'Arial', sans-serif; 
+            background-color: #f8f9fa; 
+            color: #333; 
+        }
+        .hero-section { 
+            background: linear-gradient(135deg, #007bff 0%, #0056b3 100%); 
+            color: white; 
+            padding: 80px 0; 
+            text-align: center; 
+            border-bottom: 5px solid #ffc107;
+        }
+        .hero-section h1 { 
+            font-size: 3.5rem; 
+            margin-bottom: 20px; 
+            font-weight: bold;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        .hero-section .lead { 
+            font-size: 1.3rem; 
+            margin-bottom: 0;
+        }
+        .section-title { 
+            margin-top: 50px; 
+            margin-bottom: 30px; 
+            padding-bottom: 15px; 
+            border-bottom: 3px solid #007bff; 
+            color: #0056b3; 
+            font-weight: bold;
+            font-size: 2.2rem;
+        }
+        .section-title i { 
+            margin-left: 15px; /* Adjusted for RTL */
+            margin-right: 0; /* Adjusted for RTL */
+            color: #007bff;
+        }
+        .card { 
+            margin-bottom: 25px; 
+            box-shadow: 0 6px 12px rgba(0,0,0,0.15); 
+            border: none;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 24px rgba(0,0,0,0.2);
+        }
+        .card-header { 
+            background-color: #007bff; 
+            color: white;
+            font-weight: bold; 
+            font-size: 1.1rem;
+            padding: 0.75rem 1.25rem;
+        }
+        .card-header i {
+            margin-left: 8px; /* Adjusted for RTL */
+            margin-right: 0; /* Adjusted for RTL */
+        }
+        .list-group-item { 
+            border-right: 4px solid #007bff; /* Adjusted for RTL */
+            border-left: none; /* Adjusted for RTL */
+            padding-right: 15px; /* Adjusted for RTL */
+            padding-left: 0; /* Adjusted for RTL */
+            margin-bottom: 5px;
+            background-color: #fff;
+        }
+        .accordion-button {
+            font-weight: bold;
+            color: #0056b3;
+        }
+        .accordion-button:not(.collapsed) {
+            background-color: #e7f1ff;
+            color: #0056b3;
+        }
+        .accordion-button i {
+            margin-left: 10px; /* Adjusted for RTL */
+            margin-right: 0; /* Adjusted for RTL */
+        }
+        .tokenomics-distribution .progress {
+            height: 25px;
+            font-size: 0.9rem;
+            margin-top: 5px;
+        }
+         .tokenomics-distribution strong {
+            color: #0056b3;
+        }
+        .feature-item, .use-case-item .card-body { 
+            text-align: center; 
+            padding: 25px;
+        }
+        .icon-lg { 
+            font-size: 3rem; 
+            margin-bottom: 15px; 
+            color: #007bff; 
+        }
+        .roadmap-phase .card-header {
+            font-size: 1rem;
+        }
+        .roadmap-phase .card {
+             height: 100%;
+        }
+        .disclaimer { 
+            margin-top: 60px; 
+            padding: 25px; 
+            background-color: #fff3cd; 
+            border-right: 6px solid #ffc107; /* Adjusted for RTL */
+            border-left: none; /* Adjusted for RTL */
+            font-size: 0.95rem; 
+            color: #664d03;
+        }
+        footer { 
+            text-align: center; 
+            padding: 25px 0; 
+            background-color: #343a40; 
+            color: white; 
+            margin-top: 50px; 
+        }
+        .nav-pills .nav-link {
+            color: #007bff;
+        }
+        .nav-pills .nav-link.active {
+            background-color: #007bff;
+        }
+        #sidebar {
+            position: sticky;
+            top: 20px;
+            height: calc(100vh - 40px);
+            overflow-y: auto;
+        }
+        html[dir="rtl"] #sidebar {
+            /* Adjust sidebar for RTL if needed, e.g., if using col-md-3 etc. */
+        }
+        .content-section {
+            padding-top: 70px; /* Adjust based on navbar height if fixed */
+            margin-top: -70px; /* Adjust based on navbar height if fixed */
+        }
+        html[dir="rtl"] .ms-sm-auto {
+            margin-right: auto !important;
+            margin-left: 0 !important;
+        }
+        html[dir="rtl"] .me-2 {
+            margin-left: 0.5rem !important;
+            margin-right: 0 !important;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="hero-section">
+        <div class="container">
+            <i class="bi bi-file-earmark-text" style="font-size: 4.5rem; color: white; margin-bottom:15px;"></i>
+            <h1>מסמך חזון CoinBFF</h1>
+            <p class="lead">מהפכה בתרומה לצדקה באמצעות טכנולוגיית בלוקצ'יין.</p>
+        </div>
+    </header>
+
+    <div class="container-fluid mt-4">
+        <div class="row">
+            <nav id="sidebar" class="col-md-3 col-lg-2 d-md-block bg-light sidebar collapse">
+                <div class="position-sticky pt-3">
+                    <h5 class="sidebar-heading d-flex justify-content-between align-items-center px-3 mt-4 mb-1 text-muted">
+                        <span>ניווט</span>
+                    </h5>
+                    <ul class="nav nav-pills flex-column">
+                        <li class="nav-item"><a class="nav-link active" href="#executive-summary">תקציר מנהלים</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#introduction">1. מבוא</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#what-is-coinbff">2. מהו CoinBFF?</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#technology">3. טכנולוגיה</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#tokenomics">4. טוקנומיקס</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#key-features">5. תכונות עיקריות</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#use-cases">6. מקרי שימוש</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#roadmap">7. מפת דרכים</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#team-vision">8. צוות וחזון</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#conclusion">9. סיכום</a></li>
+                    </ul>
+                </div>
+            </nav>
+
+            <main class="col-md-9 ms-sm-auto col-lg-10 px-md-4" data-bs-spy="scroll" data-bs-target="#sidebar" data-bs-offset="0" tabindex="0">
+                
+                <section id="executive-summary" class="content-section">
+                    <h2 class="section-title"><i class="bi bi-card-text"></i>תקציר מנהלים</h2>
+                    <p>CoinBFF היא מטבע חברתית מהפכנית המבוססת על בלוקצ'יין את'ריום, שנועדה לשנות את עולם התרומות לצדקה. CoinBFF יוצרת מערכת אקולוגית שקופה, בטוחה ומתגמלת לתרומות, מחברת בין אנשים נדיבים ליוזמות ראויות ומציעה תמריצים חדשניים להשתתפות.</p>
+                </section>
+
+                <section id="introduction" class="content-section">
+                    <h2 class="section-title"><i class="bi bi-lightbulb"></i>1. מבוא</h2>
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <div class="card">
+                                <div class="card-header"><i class="bi bi-exclamation-triangle-fill"></i> 1.1 הצגת הבעיה</div>
+                                <div class="card-body">
+                                    <p>תרומה מסורתית לצדקה מתמודדת עם מספר אתגרים:</p>
+                                    <ul class="list-group list-group-flush">
+                                        <li class="list-group-item">חוסר שקיפות בשימוש בכספי התרומות</li>
+                                        <li class="list-group-item">קושי לראות את ההשפעה של התרומות</li>
+                                        <li class="list-group-item">מעט מאוד תמריצים להמשך נתינה</li>
+                                        <li class="list-group-item">בעיות אמון בין תורמים לארגונים</li>
+                                        <li class="list-group-item">מערכות תרומה לא יעילות ועלויות ניהול גבוהות</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="card">
+                                <div class="card-header"><i class="bi bi-check2-circle"></i> 1.2 הפתרון</div>
+                                <div class="card-body">
+                                    <p>CoinBFF מתמודדת עם האתגרים האלו באמצעות פלטפורמה מבוססת בלוקצ'יין שמאפשרת:</p>
+                                    <ul class="list-group list-group-flush">
+                                        <li class="list-group-item">שקיפות מלאה לכל התרומות באמצעות רישומים שאינם ניתנים לשינוי</li>
+                                        <li class="list-group-item">מערכת תגמולים שמעודדת נדיבות</li>
+                                        <li class="list-group-item">בניית קהילה של אנשים המחויבים לשינוי חיובי</li>
+                                        <li class="list-group-item">ניצול אבטחת את'ריום וחוזים חכמים להבטחת אמון</li>
+                                        <li class="list-group-item">הפחתת עלויות ניהול באמצעות עסקאות בלוקצ'יין יעילות</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="what-is-coinbff" class="content-section">
+                    <h2 class="section-title"><i class="bi bi-patch-question-fill"></i>2. מהו CoinBFF?</h2>
+                    <p>CoinBFF הוא טוקן חברתי מבוסס את'ריום שנועד לחולל מהפכה בתחום התרומות לצדקה. הוא מייצג שינוי יסודי באופן שבו אנשים תורמים למטרות על ידי יצירת מערכת אקולוגית בת קיימא שבה נדיבות נחגגת, מתועדת ומתוגמלת.</p>
+                    <p>הפלטפורמה שלנו משלבת את האבטחה והשקיפות של טכנולוגיית הבלוקצ'יין עם ממשל מונחה קהילה כדי ליצור פרדיגמה חדשה לפילנתרופיה – כזו שבה כל תרומה ניתנת לאימות, כל תורם זוכה להכרה, וקבלת החלטות קולקטיבית קובעת את כיוון היוזמות הפילנתרופיות.</p>
+                </section>
+
+                <section id="technology" class="content-section">
+                    <h2 class="section-title"><i class="bi bi-cpu-fill"></i>3. טכנולוגיה</h2>
+                    <div class="accordion" id="technologyAccordion">
+                        <div class="accordion-item">
+                            <h3 class="accordion-header" id="headingBlockchain">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseBlockchain" aria-expanded="false" aria-controls="collapseBlockchain">
+                                    <i class="bi bi-shield-lock-fill"></i>3.1 יישום בלוקצ'יין
+                                </button>
+                            </h3>
+                            <div id="collapseBlockchain" class="accordion-collapse collapse" aria-labelledby="headingBlockchain" data-bs-parent="#technologyAccordion">
+                                <div class="accordion-body">
+                                    <p>CoinBFF בנוי על בלוקצ'יין את'ריום, שנבחר בזכות:</p>
+                                    <ul>
+                                        <li>תשתית אבטחה חזקה</li>
+                                        <li>יכולות חוזים חכמים</li>
+                                        <li>אימוץ רחב ותמיכה קהילתית</li>
+                                        <li>יכולת פעולה הדדית עם פרוטוקולי DeFi קיימים</li>
+                                        <li>שיפורי מדרגיות מתוכננים</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header" id="headingSmartContracts">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSmartContracts" aria-expanded="false" aria-controls="collapseSmartContracts">
+                                    <i class="bi bi-file-code-fill"></i>3.2 חוזים חכמים
+                                </button>
+                            </h3>
+                            <div id="collapseSmartContracts" class="accordion-collapse collapse" aria-labelledby="headingSmartContracts" data-bs-parent="#technologyAccordion">
+                                <div class="accordion-body">
+                                    <p>הפונקציונליות המרכזית של CoinBFF מתאפשרת באמצעות מספר חוזים חכמים:</p>
+                                    <ul>
+                                        <li><strong>חוזה הטוקן:</strong> מנהל את היצירה, ההפצה והעסקאות של טוקני BFFS</li>
+                                        <li><strong>חוזה תרומות:</strong> מטפל בתרומות לצדקה ובהקצאה אוטומטית</li>
+                                        <li><strong>חוזה החזקה (Staking):</strong> מאפשר החזקת טוקנים לתגמולים ויצירת תרומות</li>
+                                        <li><strong>חוזה ממשל:</strong> מאפשר הצבעה קהילתית על החלטות הפלטפורמה</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header" id="headingTechArchitecture">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTechArchitecture" aria-expanded="false" aria-controls="collapseTechArchitecture">
+                                    <i class="bi bi-diagram-3-fill"></i>3.3 ארכיטקטורה טכנית
+                                </button>
+                            </h3>
+                            <div id="collapseTechArchitecture" class="accordion-collapse collapse" aria-labelledby="headingTechArchitecture" data-bs-parent="#technologyAccordion">
+                                <div class="accordion-body">
+                                    <p>התשתית הטכנית שלנו כוללת:</p>
+                                    <ul>
+                                        <li>שילוב ארנק מאובטח לאחסון טוקנים ועסקאות</li>
+                                        <li>מנגנוני ממשל מבוזרים</li>
+                                        <li>מערכות שקופות למעקב אחר תרומות</li>
+                                        <li>תאימות בין-פלטפורמית</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="tokenomics" class="content-section">
+                    <h2 class="section-title"><i class="bi bi-coin"></i>4. טוקנומיקס</h2>
+                    <div class="row">
+                        <div class="col-lg-7">
+                            <div class="card">
+                                <div class="card-header"><i class="bi bi-pie-chart-fill"></i> 4.1 חלוקת טוקנים</div>
+                                <div class="card-body tokenomics-distribution">
+                                    <p>ההיצע הכולל של טוקני BFFS קבוע על 21,000,000, ומחולק באופן הבא:</p>
+                                    <div><strong>Founder long term allocation:</strong> 30% (6,300,000 BFFS) <div class="progress mt-1"><div class="progress-bar bg-warning" role="progressbar" style="width: 30%;" aria-valuenow="30" aria-valuemin="0" aria-valuemax="100">30%</div></div></div>
+                                    <div class="mt-3"><strong>Founder operational allocation:</strong> 18% (3,780,000 BFFS) <div class="progress mt-1"><div class="progress-bar bg-warning" role="progressbar" style="width: 18%;" aria-valuenow="18" aria-valuemin="0" aria-valuemax="100">18%</div></div></div>
+                                    <div class="mt-2"><strong>תגמולים לקהילה:</strong> 22% (4,620,000 BFFS) <div class="progress mt-1"><div class="progress-bar" role="progressbar" style="width: 22%;" aria-valuenow="22" aria-valuemin="0" aria-valuemax="100">22%</div></div></div>
+                                    <div class="mt-2"><strong>שותפי צדקה:</strong> 12% (2,520,000 BFFS) <div class="progress mt-1"><div class="progress-bar bg-success" role="progressbar" style="width: 12%;" aria-valuenow="12" aria-valuemin="0" aria-valuemax="100">12%</div></div></div>
+                                    <div class="mt-2"><strong>פיתוח:</strong> 10% (2,100,000 BFFS) <div class="progress mt-1"><div class="progress-bar bg-info" role="progressbar" style="width: 10%;" aria-valuenow="10" aria-valuemin="0" aria-valuemax="100">10%</div></div></div>
+                                    <div class="mt-2"><strong>צוות:</strong> 5% (1,050,000 BFFS) <div class="progress mt-1"><div class="progress-bar bg-warning text-dark" role="progressbar" style="width: 5%;" aria-valuenow="5" aria-valuemin="0" aria-valuemax="100">5%</div></div></div>
+                                    <div class="mt-2"><strong>עתודה:</strong> 3% (630,000 BFFS) <div class="progress mt-1"><div class="progress-bar bg-danger" role="progressbar" style="width: 3%;" aria-valuenow="3" aria-valuemin="0" aria-valuemax="100">3%</div></div></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-5">
+                            <div class="card">
+                                <div class="card-header"><i class="bi bi-gear-wide-connected"></i> 4.2 מכניקת הטוקן</div>
+                                <div class="card-body">
+                                    <p>CoinBFF מיישמת מודל טוקנומיקס דפלציוני שבו אחוז קטן מכל עסקה מופנה אוטומטית לצדקה, ויוצר מערכת אקולוגית בת קיימא של נתינה. מנגנון זה מבטיח כי:</p>
+                                    <ol>
+                                        <li>כל עסקה תורמת למטרות צדקה</li>
+                                        <li>ערך הטוקן עשוי לעלות עם הזמן עקב לחץ דפלציוני</li>
+                                        <li>המערכת האקולוגית שומרת על תמיכה צדקה מתמשכת</li>
+                                    </ol>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row mt-3">
+                        <div class="col-lg-6">
+                            <div class="card">
+                                <div class="card-header"><i class="bi bi-graph-up-arrow"></i> 4.3 תגמולי החזקה (Staking)</div>
+                                <div class="card-body">
+                                     <p>מחזיקי טוקנים יכולים להחזיק (stake) את ה-BFFS שלהם כדי:</p>
+                                    <ul>
+                                        <li>להרוויח תגמולים תוך יצירת תרומות למטרות צדקה בו זמנית</li>
+                                        <li>להגדיל את השפעתם באמצעות תקופות החזקה ארוכות יותר</li>
+                                        <li>לקבל זכויות ממשל משופרות המבוססות על משך וסכום ההחזקה</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="card">
+                                <div class="card-header"><i class="bi bi-person-check-fill"></i> 4.4 זכויות ממשל</div>
+                                <div class="card-body">
+                                    <p>מחזיקי BFFS משתתפים בממשל הפלטפורמה על ידי:</p>
+                                    <ul>
+                                        <li>הצבעה על אילו יוזמות צדקה לתמוך</li>
+                                        <li>הצעת תכונות חדשות ושיפורי פלטפורמה</li>
+                                        <li>השפעה על הכיוון האסטרטגי של הפלטפורמה</li>
+                                        <li>יצירת פלטפורמת פילנתרופיה מונעת קהילה באמת</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="key-features" class="content-section">
+                    <h2 class="section-title"><i class="bi bi-stars"></i>5. תכונות עיקריות</h2>
+                    <div class="row">
+                        <div class="col-md-6 col-lg-3 mb-4">
+                            <div class="card feature-item h-100">
+                                <div class="card-body">
+                                    <i class="bi bi-eye-fill icon-lg"></i>
+                                    <h4>5.1 שקיפות מלאה</h4>
+                                    <p>כל תרומה נרשמת בבלוקצ'יין, ומספקת שקיפות מלאה. תורמים יכולים לעקוב אחר תרומות, מה שמבטיח אחריותיות.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-3 mb-4">
+                            <div class="card feature-item h-100">
+                                <div class="card-body">
+                                    <i class="bi bi-gift-fill icon-lg"></i>
+                                    <h4>5.2 תגמולים על נתינה</h4>
+                                    <p>מתגמלים נדיבות. ככל שתתנו יותר, כך תפתחו יותר הטבות, כולל תגמולים מדורגים וגישה בלעדית.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-3 mb-4">
+                            <div class="card feature-item h-100">
+                                <div class="card-body">
+                                    <i class="bi bi-people-fill icon-lg"></i>
+                                    <h4>5.3 קהילה תוססת</h4>
+                                    <p>הצטרפו לרשת המחויבת לשינוי חיובי, עם פורומים, אירועים וקבלת החלטות משותפת.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-3 mb-4">
+                            <div class="card feature-item h-100">
+                                <div class="card-body">
+                                    <i class="bi bi-shield-check icon-lg"></i>
+                                    <h4>5.4 אבטחת את'ריום</h4>
+                                    <p>בנוי על הבלוקצ'יין החזק של את'ריום, המבטיח תרומות מאובטחות עם פרוטוקולים וביקורות בתקן התעשייה.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="use-cases" class="content-section">
+                    <h2 class="section-title"><i class="bi bi-briefcase-fill"></i>6. מקרי שימוש</h2>
+                    <div class="row">
+                        <div class="col-lg-4 mb-4">
+                            <div class="card use-case-item h-100">
+                                <div class="card-body">
+                                    <i class="bi bi-person-heart icon-lg"></i>
+                                    <h4 class="card-title">6.1 תורמים פרטיים</h4>
+                                    <ul class="list-unstyled text-start mt-3">
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>ביצוע תרומות שקופות</li>
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>מעקב אחר השפעה בזמן אמת</li>
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>קבלת תגמולים על נתינה</li>
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>השתתפות בממשל</li>
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>בניית היסטוריית נתינה ניתנת לאימות</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-4 mb-4">
+                            <div class="card use-case-item h-100">
+                                <div class="card-body">
+                                    <i class="bi bi-bank2 icon-lg"></i>
+                                    <h4 class="card-title">6.2 ארגוני צדקה</h4>
+                                     <ul class="list-unstyled text-start mt-3">
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>קבלת מימון ישירות</li>
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>הפגנת שקיפות</li>
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>יצירת קשר עם תומכים</li>
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>יצירת קמפיינים מותאמים אישית</li>
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>גישה לתורמים בעלי ידע בקריפטו</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-4 mb-4">
+                            <div class="card use-case-item h-100">
+                                <div class="card-body">
+                                    <i class="bi bi-award-fill icon-lg"></i>
+                                    <h4 class="card-title">6.3 אחריות חברתית תאגידית</h4>
+                                    <ul class="list-unstyled text-start mt-3">
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>נתינה תאגידית שקופה</li>
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>מעקב קל אחר תרומות</li>
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>מעורבות עובדים</li>
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>רישומי השפעה חברתית ניתנים לאימות</li>
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>שילוב עם מסגרות CSR</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="roadmap" class="content-section">
+                    <h2 class="section-title"><i class="bi bi-signpost-split-fill"></i>7. מפת דרכים</h2>
+                    <div class="row">
+                        <div class="col-md-6 col-lg-3 mb-4 roadmap-phase">
+                            <div class="card">
+                                <div class="card-header bg-primary text-white"><i class="bi bi-1-circle-fill me-2"></i>שלב 1: השקה</div>
+                                <div class="card-body">
+                                    <ul>
+                                        <li>שחרור טוקן ראשוני</li>
+                                        <li>השקת אתר</li>
+                                        <li>יוזמות לבניית קהילה</li>
+                                        <li>פריסת חוזים חכמים מרכזיים</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-3 mb-4 roadmap-phase">
+                            <div class="card">
+                                <div class="card-header bg-success text-white"><i class="bi bi-2-circle-fill me-2"></i>שלב 2: שותפויות</div>
+                                <div class="card-body">
+                                    <ul>
+                                        <li>יצירת שותפויות עם ארגוני צדקה</li>
+                                        <li>שילוב עם פלטפורמות תרומה</li>
+                                        <li>הרחבת שימושיות הטוקן</li>
+                                        <li>תכונות אבטחה משופרות</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-3 mb-4 roadmap-phase">
+                            <div class="card">
+                                <div class="card-header bg-info text-white"><i class="bi bi-3-circle-fill me-2"></i>שלב 3: צמיחת הפלטפורמה</div>
+                                <div class="card-body">
+                                    <ul>
+                                        <li>השקת אפליקציה סלולרית</li>
+                                        <li>יישום שכבות תגמול</li>
+                                        <li>הרחבת יכולות ממשל קהילתי</li>
+                                        <li>הצגת אפשרויות החזקה (staking) מתקדמות</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-3 mb-4 roadmap-phase">
+                            <div class="card">
+                                <div class="card-header bg-warning text-dark"><i class="bi bi-4-circle-fill me-2"></i>שלב 4: התרחבות גלובלית</div>
+                                <div class="card-body">
+                                    <ul>
+                                        <li>תמיכה רב-לשונית</li>
+                                        <li>שותפויות צדקה גלובליות</li>
+                                        <li>מערכות מעקב תרומות מתקדמות</li>
+                                        <li>בחינת תאימות בין-רשתית (cross-chain)</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="team-vision" class="content-section">
+                    <h2 class="section-title"><i class="bi bi-bullseye"></i>8. צוות וחזון</h2>
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <div class="card">
+                                <div class="card-header"><i class="bi bi-flag-fill"></i> 8.1 המשימה שלנו</div>
+                                <div class="card-body">
+                                    <p>המשימה שלנו היא למנף את טכנולוגיית הבלוקצ'יין כדי ליצור עולם נדיב ומחובר יותר, שבו כל תרומה עושה שינוי משמעותי.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="card">
+                                <div class="card-header"><i class="bi bi-binoculars-fill"></i> 8.2 החזון שלנו</div>
+                                <div class="card-body">
+                                    <p>אנו רואים בעיני רוחנו עתיד שבו נתינה הופכת לחלק בלתי נפרד מעסקאות דיגיטליות יומיומיות, ויוצרת תרבות גלובלית של נדיבות.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="conclusion" class="content-section">
+                    <h2 class="section-title"><i class="bi bi-check-all"></i>9. סיכום</h2>
+                    <p>CoinBFF מייצגת שינוי פרדיגמה בתרומות לצדקה על ידי מיזוג טכנולוגיית בלוקצ'יין עם פילנתרופיה. בעודנו בונים מערכת אקולוגית זו, אנו מזמינים אתכם להצטרף אלינו ביצירת גישה שקופה, מתגמלת ומשפיעה יותר לנדיבות.</p>
+                    <p class="fw-bold">על ידי השתתפות במערכת האקולוגית של CoinBFF, אינכם רק משקיעים בטוקן – אתם הופכים לחלק מתנועה לשינוי האופן שבו העולם נותן.</p>
+                </section>
+
+                <div class="disclaimer">
+                    <p class="mb-0"><strong>כתב ויתור:</strong> מסמך חזון זה מיועד למטרות מידע בלבד ואינו מהווה ייעוץ פיננסי. השקעות במטבעות קריפטוגרפיים כרוכות בסיכונים, ועליכם לערוך מחקר משלכם לפני ההשתתפות.</p>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 CoinBFF. כל הזכויות שמורות.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Activate Bootstrap scrollspy on the main nav element
+        const mainNav = document.body.querySelector('#sidebar');
+        if (mainNav) {
+            new bootstrap.ScrollSpy(document.body, {
+                target: '#sidebar',
+                offset: 100, 
+            });
+        }
+
+        // Smooth scroll for internal links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                if (this.hash !== "") {
+                    // Prevent default anchor click behavior
+                    // e.preventDefault(); // Commented out to allow sidebar active state to update correctly with ScrollSpy
+
+                    // Store hash
+                    var hash = this.hash;
+                    const targetElement = document.querySelector(hash);
+                    if(targetElement) {
+                         // Using scrollIntoView for smoother scrolling if supported
+                        targetElement.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx prisma db pull:*)",
+      "Bash(npx prisma generate:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)",
+      "Bash(ls:*)",
+      "Bash(npx next:*)",
+      "Bash(curl:*)",
+      "Bash(git stash:*)",
+      "Bash(node:*)",
+      "Bash(tasklist:*)",
+      "Bash(git:*)",
+      "Bash(grep:*)",
+      "Bash(cd:*)",
+      "Bash(wc -l public/coinbff-whitepaper-*.html)"
+    ]
+  }
+}

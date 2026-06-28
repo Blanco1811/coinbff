@@ -1,0 +1,25 @@
+{
+  "campaignId": "cmf2n2htb0001rhhxsdgnw7bn",
+  "rewards": [
+    {
+      "id": "1772287813596",
+      "title": "כדשגכדש",
+      "description": "גדשכדשגכדש",
+      "amount": "200",
+      "imageUrl": "",
+      "isUnlimited": true,
+      "maxQuantity": ""
+    },
+    {
+      "id": "1772287960662",
+      "title": "שגכשג",
+      "description": "כגדשכדשכד",
+      "amount": "500",
+      "imageUrl": "",
+      "isUnlimited": true,
+      "maxQuantity": ""
+    }
+  ],
+  "lastUpdated": "2026-02-28T14:12:56.966Z",
+  "version": "1.0"
+}

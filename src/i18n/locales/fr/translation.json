@@ -1,0 +1,194 @@
+{
+  "header": {
+    "home": "Accueil",
+    "about": "À Propos",
+    "features": "Fonctionnalités",
+    "roadmap": "Feuille de Route",
+    "community": "Communauté",
+    "login": "Connexion",
+    "logout": "Déconnexion",
+    "greeting": "Bonjour, {{name}}",
+    "wallet": "Portefeuille",
+    "tools": "Outils",
+    "whitepaper": "Livre blanc",
+    "campaigns": "Campagnes",
+    "bffWallets": "Portefeuilles BFF"
+  },
+  "hero": {
+    "title": "CoinBFF",
+    "slogan": "Lancez Votre Campagne. Faites la Différence.",
+    "subtitle": "La plateforme de collecte de fonds où chacun peut créer une campagne et mobiliser sa communauté pour soutenir les causes qui comptent le plus.",
+    "cta": "Lancer une Campagne",
+    "scroll": "Défiler"
+  },
+  "about": {
+    "title": "À Propos de CoinBFF",
+    "description": "CoinBFF est une plateforme de collecte de fonds qui permet aux particuliers, aux associations et aux communautés de créer des campagnes et de collecter des fonds pour les causes auxquelles ils croient. Nos outils facilitent le partage de votre histoire, la connexion avec vos soutiens et le suivi de chaque don en toute transparence.",
+    "mission": "Notre mission est de rendre la collecte de fonds accessible à tous — que vous financiez un projet communautaire, souteniez une association caritative ou aidiez quelqu'un dans le besoin. Chaque campagne compte.",
+    "vision": "Nous envisageons un monde où chacun peut mobiliser sa communauté pour créer un changement positif, avec une plateforme qui rend le don simple, transparent et gratifiant.",
+    "valueTags": {
+      "security": "Sécurité",
+      "trust": "Confiance",
+      "innovation": "Innovation",
+      "community": "Communauté"
+    }
+  },
+  "features": {
+    "title": "Pourquoi CoinBFF ?",
+    "transparency": {
+      "title": "Transparence Totale",
+      "description": "Suivez chaque don en temps réel. Les donateurs et les créateurs de campagnes peuvent voir exactement où vont les fonds, renforçant la confiance à chaque étape."
+    },
+    "rewards": {
+      "title": "Création de Campagne Facile",
+      "description": "Créez votre campagne de collecte de fonds en quelques minutes grâce à nos outils intuitifs. Ajoutez des images, définissez des objectifs et partagez votre histoire avec le monde."
+    },
+    "community": {
+      "title": "Communauté Dynamique",
+      "description": "Rejoignez des milliers de créateurs de campagnes et de donateurs qui font déjà la différence. Chaque contribution renforce notre communauté."
+    },
+    "security": {
+      "title": "Dons Sécurisés",
+      "description": "Vos dons sont protégés par une sécurité aux normes de l'industrie. Nous acceptons également les paiements en cryptomonnaie pour plus de flexibilité."
+    }
+  },
+  "tokenomics": {
+    "title": "Le Jeton BFFS",
+    "supply": "Notre plateforme est propulsée par le jeton BFFS — une partie modeste mais significative de l'écosystème CoinBFF.",
+    "distribution": {
+      "title": "Comment BFFS Soutient les Campagnes",
+      "founderLongTerm": "Founder long term allocation - 30%",
+      "founderOperational": "Founder operational allocation - 18%",
+      "community": "Récompenses pour les Donateurs : 22%",
+      "charity": "Financement des Campagnes : 12%",
+      "development": "Développement de la Plateforme : 10%",
+      "team": "Équipe : 5%",
+      "reserve": "Réserve : 3%"
+    },
+    "mechanics": {
+      "title": "Dons Intégrés",
+      "description": "Une partie de chaque transaction BFFS est automatiquement dirigée vers les campagnes actives, créant un flux de soutien durable en complément des dons directs."
+    },
+    "staking": {
+      "title": "Récompenses pour les Donateurs",
+      "description": "Les donateurs et soutiens actifs gagnent des récompenses en BFFS pour les remercier de leur générosité. Plus vous donnez, plus vous gagnez."
+    },
+    "governance": {
+      "title": "Voix de la Communauté",
+      "description": "Les détenteurs de BFFS aident à décider quelles campagnes reçoivent un soutien supplémentaire de la plateforme, gardant CoinBFF véritablement piloté par la communauté."
+    }
+  },
+  "roadmap": {
+    "title": "Feuille de Route",
+    "phase1": {
+      "title": "Phase 1 : Lancement de la Plateforme",
+      "description": "Outils de création de campagnes, système de dons et lancement de la communauté."
+    },
+    "phase2": {
+      "title": "Phase 2 : Grandir Ensemble",
+      "description": "Partenariats avec des associations et des organismes caritatifs pour apporter des campagnes plus impactantes à la plateforme."
+    },
+    "phase3": {
+      "title": "Phase 3 : Expérience Améliorée",
+      "description": "Application mobile, programme de récompenses pour les donateurs et analyses avancées des campagnes."
+    },
+    "phase4": {
+      "title": "Phase 4 : Portée Mondiale",
+      "description": "Support multilingue, campagnes internationales et options de paiement élargies incluant les cryptomonnaies."
+    },
+    "status": {
+      "completed": "Terminé",
+      "inProgress": "En cours",
+      "upcoming": "À venir"
+    }
+  },
+  "cta": {
+    "title": "Prêt à Lancer Votre Campagne ?",
+    "description": "Rejoignez CoinBFF aujourd'hui et commencez à collecter des fonds pour les causes qui vous tiennent à cœur. Cela ne prend que quelques minutes.",
+    "button": "Commencer"
+  },
+  "footer": {
+    "rights": "© 2025 CoinBFF. Tous droits réservés.",
+    "contact": "Contactez-nous",
+    "terms": "Conditions d'Utilisation",
+    "privacy": "Politique de Confidentialité",
+    "cookiePolicy": "Politique de Cookies",
+    "links": "Liens",
+    "resources": "Ressources",
+    "legal": "Juridique",
+    "connect": "Connexion",
+    "whitepaper": "Livre Blanc",
+    "faqs": "FAQ",
+    "bffWallets": "Portefeuilles BFF"
+  },
+  "campaignPage": {
+    "notFound": "Campagne introuvable",
+    "notFoundDesc": "La campagne demandée est introuvable.",
+    "backToList": "Retour à la liste",
+    "backToHome": "Retour à l'accueil",
+    "loading": "Chargement de la campagne...",
+    "aboutTitle": "À propos de cette campagne",
+    "recentDonations": "Dons récents",
+    "noDonations": "Pas encore de dons. Soyez le premier à soutenir cette campagne !",
+    "campaignProgress": "Progression de la campagne",
+    "goal": "Objectif :",
+    "raised": "collecté",
+    "chooseReward": "Choisissez votre récompense",
+    "customAmount": "Montant personnalisé",
+    "customAmountDesc": "Choisissez votre propre montant de don",
+    "enterAmount": "Entrez le montant",
+    "donateNow": "Faire un don",
+    "limited": "Limité :",
+    "startDate": "Date de début :",
+    "endDate": "Date de fin :",
+    "cryptoDonate": "Donner en cryptomonnaie",
+    "cryptoDesc": "Envoyez des ETH directement au portefeuille de cette campagne :",
+    "copy": "Copier",
+    "copied": "Copié !",
+    "cryptoWarning": "Envoyez uniquement des ETH à cette adresse. D'autres cryptomonnaies pourraient être perdues.",
+    "important": "Important :"
+  },
+  "promotedCampaigns": {
+    "loading": "Chargement des campagnes en vedette...",
+    "badge": "En vedette",
+    "title": "Campagnes en Vedette",
+    "subtitle": "Découvrez des campagnes percutantes qui font la différence dans les communautés du monde entier",
+    "viewAll": "Voir toutes les campagnes",
+    "viewCampaign": "Voir la campagne",
+    "raised": "collecté",
+    "goal": "Objectif :",
+    "complete": "terminé"
+  },
+  "share": {
+    "shareCampaign": "Partager cette campagne",
+    "shareVideo": "Partager la vidéo",
+    "shareSite": "Partager CoinBFF"
+  },
+  "homeShowcase": {
+    "loading": "Chargement de la section...",
+    "error": "Cette section est temporairement indisponible."
+  },
+  "faq": {
+    "title": "Questions Fréquentes",
+    "q1": {
+      "question": "Qu'est-ce que CoinBFF ?",
+      "answer": "CoinBFF est une plateforme de collecte de fonds où chacun peut créer des campagnes pour collecter des fonds pour les causes qui lui tiennent à cœur — des projets communautaires aux initiatives caritatives."
+    },
+    "q2": {
+      "question": "Comment créer une campagne ?",
+      "answer": "Inscrivez-vous simplement, cliquez sur 'Créer une Campagne', ajoutez votre histoire, définissez un objectif et partagez-la avec votre réseau. Il ne faut que quelques minutes pour commencer."
+    },
+    "q3": {
+      "question": "Mon don est-il sécurisé ?",
+      "answer": "Oui, tous les dons sont traités de manière sécurisée. Nous proposons également des options de paiement en cryptomonnaie pour ceux qui le préfèrent."
+    },
+    "q4": {
+      "question": "Comment puis-je m'impliquer ?",
+      "answer": "Vous pouvez créer votre propre campagne, faire un don aux campagnes existantes ou partager des campagnes avec votre communauté pour les aider à atteindre leurs objectifs."
+    },
+    "q5": {
+      "question": "Où puis-je trouver le livre blanc ?",
+      "answer": "Notre livre blanc est disponible dans la section ressources de notre site web, fournissant des informations détaillées sur le projet et notre jeton BFFS."
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "campaignId": "cmjas62hy0005izissyb510k1",
+  "rewards": [
+    {
+      "id": "1766022188214",
+      "title": "עזרה ",
+      "description": "עזרה למילואימניקים",
+      "amount": "100",
+      "imageUrl": "",
+      "isUnlimited": true,
+      "maxQuantity": ""
+    }
+  ],
+  "lastUpdated": "2025-12-18T01:47:28.768Z",
+  "version": "1.0"
+}

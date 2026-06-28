@@ -1,0 +1,17 @@
+.policy-layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.policy-main {
+  flex: 1;
+  background: linear-gradient(135deg, var(--background-light) 0%, var(--background) 100%);
+  padding: 2rem 0;
+}
+
+@media (max-width: 768px) {
+  .policy-main {
+    padding: 1rem 0;
+  }
+}

@@ -1,0 +1,352 @@
+{
+  "common": {
+    "coin": "Coin",
+    "bff": "BFF"
+  },
+  "nav": {
+    "about": "About",
+    "features": "Features",
+    "roadmap": "Roadmap",
+    "joinNow": "Join Now"
+  },
+  "header": {
+    "home": "Home",
+    "about": "About",
+    "features": "Features",
+    "roadmap": "Roadmap",
+    "community": "Community",
+    "login": "Login",
+    "logout": "Logout",
+    "admin": "Admin",
+    "campaigns": "Campaigns",
+    "whitepaper": "Whitepaper",
+    "greeting": "Hello, {{name}}",
+    "wallet": "Wallet",
+    "tools": "Tools",
+    "bffWallets": "BFF Wallets"
+  },
+  "hero": {
+    "title": "CoinBFF",
+    "slogan": "Launch Your Campaign. Make a Difference.",
+    "subtitle": "The fundraising platform where anyone can create a campaign and rally their community to support the causes that matter most.",
+    "cta": "Start a Campaign",
+    "scroll": "Scroll"
+  },
+  "about": {
+    "title": "About CoinBFF",
+    "description": "CoinBFF is a fundraising platform that empowers individuals, nonprofits, and communities to create campaigns and raise funds for the causes they believe in. Our tools make it easy to share your story, reach supporters, and track every donation with full transparency.",
+    "missionTitle": "Our Mission",
+    "mission": "Our mission is to make fundraising accessible to everyone — whether you're funding a community project, supporting a charity, or helping someone in need. Every campaign counts.",
+    "visionTitle": "Our Vision",
+    "vision": "We envision a world where anyone can mobilize their community to create positive change, with a platform that makes giving simple, transparent, and rewarding.",
+    "valueTags": {
+      "security": "Security",
+      "trust": "Trust",
+      "innovation": "Innovation",
+      "community": "Community"
+    }
+  },
+  "features": {
+    "title": "Why CoinBFF?",
+    "transparency": {
+      "title": "Full Transparency",
+      "description": "Track every donation in real time. Donors and campaign creators can see exactly where funds go, building trust at every step."
+    },
+    "rewards": {
+      "title": "Easy Campaign Creation",
+      "description": "Set up your fundraising campaign in minutes with our intuitive tools. Add images, set goals, and share your story with the world."
+    },
+    "community": {
+      "title": "Vibrant Community",
+      "description": "Join thousands of campaigners and donors who are already making a difference. Every contribution strengthens our community."
+    },
+    "security": {
+      "title": "Secure Donations",
+      "description": "Your donations are protected with industry-standard security. We also support cryptocurrency payments for added flexibility."
+    }
+  },
+  "tokenomics": {
+    "title": "The BFFS Token",
+    "supply": "Our platform is powered by the BFFS token — a small but meaningful part of the CoinBFF ecosystem.",
+    "distribution": {
+      "title": "How BFFS Supports Campaigns",
+      "founderLongTerm": "Founder long term allocation - 30%",
+      "founderOperational": "Founder operational allocation - 18%",
+      "community": "Donor Rewards: 22%",
+      "charity": "Campaign Funding: 12%",
+      "development": "Platform Development: 10%",
+      "team": "Team: 5%",
+      "reserve": "Reserve: 3%"
+    },
+    "mechanics": {
+      "title": "Built-in Giving",
+      "description": "A portion of every BFFS transaction is automatically directed to active campaigns, creating a sustainable stream of support alongside direct donations."
+    },
+    "staking": {
+      "title": "Rewards for Donors",
+      "description": "Active donors and supporters earn BFFS rewards as a thank-you for their generosity. The more you give, the more you earn."
+    },
+    "governance": {
+      "title": "Community Voice",
+      "description": "BFFS holders help decide which campaigns receive additional platform support, keeping CoinBFF truly community-driven."
+    }
+  },
+  "roadmap": {
+    "title": "Roadmap",
+    "phase1": {
+      "title": "Phase 1: Platform Launch",
+      "description": "Campaign creation tools, donation system, and community launch."
+    },
+    "phase2": {
+      "title": "Phase 2: Growing Together",
+      "description": "Partnering with nonprofits and charities to bring more impactful campaigns to the platform."
+    },
+    "phase3": {
+      "title": "Phase 3: Enhanced Experience",
+      "description": "Mobile app, donor rewards program, and advanced campaign analytics."
+    },
+    "phase4": {
+      "title": "Phase 4: Global Reach",
+      "description": "Multilingual support, international campaigns, and expanded payment options including crypto."
+    },
+    "status": {
+      "completed": "Completed",
+      "inProgress": "In Progress",
+      "upcoming": "Upcoming"
+    }
+  },
+  "cta": {
+    "title": "Ready to Launch Your Campaign?",
+    "description": "Join CoinBFF today and start raising funds for the causes you care about. It only takes a few minutes.",
+    "button": "Get Started",
+    "hideForms": "Hide Forms",
+    "register": "Register",
+    "login": "Login"
+  },
+  "footer": {
+    "rights": "© 2025 CoinBFF. All rights reserved.",
+    "contact": "Contact Us",
+    "terms": "Terms of Service",
+    "privacy": "Privacy Policy",
+    "cookiePolicy": "Cookie Policy",
+    "links": "Links",
+    "resources": "Resources",
+    "legal": "Legal",
+    "connect": "Connect",
+    "whitepaper": "Whitepaper",
+    "documentation": "Documentation",
+    "smartContracts": "Campaigns",
+    "faqs": "FAQs",
+    "bffWallets": "BFF Wallets"
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "q1": {
+      "question": "What is CoinBFF?",
+      "answer": "CoinBFF is a fundraising platform where anyone can create campaigns to raise funds for causes they care about — from community projects to charitable initiatives."
+    },
+    "q2": {
+      "question": "How do I create a campaign?",
+      "answer": "Simply register, click 'Create Campaign', add your story, set a goal, and share it with your network. It takes just a few minutes to get started."
+    },
+    "q3": {
+      "question": "Is my donation secure?",
+      "answer": "Yes, all donations are processed securely. We also offer cryptocurrency payment options for those who prefer it."
+    },
+    "q4": {
+      "question": "How can I get involved?",
+      "answer": "You can create your own campaign, donate to existing campaigns, or share campaigns with your community to help them reach their goals."
+    },
+    "q5": {
+      "question": "Where can I find the whitepaper?",
+      "answer": "Our whitepaper is available in the resources section of our website, providing detailed information about the project and our BFFS token."
+    }
+  },
+  "registration": {
+    "title": "Join CoinBFF Community",
+    "subtitle": "Create your account to start making a difference",
+    "hideForm": "Hide Form",
+    "firstName": "First Name",
+    "firstNamePlaceholder": "Enter your first name",
+    "lastName": "Last Name",
+    "lastNamePlaceholder": "Enter your last name",
+    "email": "Email Address",
+    "emailPlaceholder": "Enter your email address",
+    "phone": "Phone Number",
+    "phonePlaceholder": "Enter your phone number",
+    "optional": "optional",
+    "password": "Password",
+    "passwordPlaceholder": "Create a secure password",
+    "confirmPassword": "Confirm Password",
+    "confirmPasswordPlaceholder": "Confirm your password",
+    "agreeTerms": "I agree to the Terms of Service and Privacy Policy",
+    "termsLink": "Terms of Service",
+    "next": "Next",
+    "back": "Back",
+    "submit": "Create Account",
+    "submitting": "Creating Account...",
+    "successTitle": "Registration Successful!",
+    "successMessage": "Your account has been created. Welcome to the CoinBFF community!",
+    "retry": "Try Again",
+    "errors": {
+      "firstNameRequired": "First name is required",
+      "lastNameRequired": "Last name is required",
+      "emailRequired": "Email address is required",
+      "emailInvalid": "Please enter a valid email address",
+      "passwordRequired": "Password is required",
+      "passwordLength": "Password must be at least 8 characters long",
+      "confirmPasswordRequired": "Please confirm your password",
+      "passwordsDoNotMatch": "Passwords do not match",
+      "termsRequired": "You must agree to the terms to continue"
+    }
+  },
+  "login": {
+    "title": "Welcome Back",
+    "subtitle": "Sign in to your CoinBFF account",
+    "email": "Email Address",
+    "emailPlaceholder": "Enter your email address",
+    "password": "Password",
+    "passwordPlaceholder": "Enter your password",
+    "rememberMe": "Remember me",
+    "forgotPassword": "Forgot password?",
+    "submit": "Sign In",
+    "submitting": "Signing In...",
+    "successTitle": "Login Successful!",
+    "successMessage": "Welcome back to the CoinBFF community!",
+    "retry": "Try Again",
+    "noAccount": "Don't have an account?",
+    "register": "Register now",
+    "errors": {
+      "emailRequired": "Email address is required",
+      "emailInvalid": "Please enter a valid email address",
+      "passwordRequired": "Password is required"
+    }
+  },
+  "campaigns": {
+    "createCampaign": "Create New Campaign",
+    "editCampaign": "Edit Campaign",
+    "basicInfo": "Basic Information",
+    "name": "Campaign Name",
+    "namePlaceholder": "Enter campaign name",
+    "shortDescription": "Short Description",
+    "shortDescPlaceholder": "Brief description (max 150 chars)",
+    "longDescription": "Full Description",
+    "longDescPlaceholder": "Detailed description of your campaign",
+    "financialInfo": "Financial Information",
+    "financialGoal": "Financial Goal (ILS)",
+    "autoComplete": "Automatically complete campaign when goal is reached",
+    "datesSection": "Campaign Dates",
+    "startDate": "Start Date",
+    "endDate": "End Date",
+    "mediaSection": "Media",
+    "mainImage": "Main Image",
+    "mainImageHelp": "Main image to represent your campaign",
+    "videoUrl": "Video URL",
+    "videoUrlHelp": "YouTube or Vimeo URL (optional)",
+    "designSection": "Design Settings",
+    "colorPalette": "Color Palette",
+    "colorPalettePlaceholder": "{\"primary\": \"#007bff\", \"secondary\": \"#6c757d\", \"accent\": \"#28a745\"}",
+    "colorPaletteHelp": "Choose colors for your landing page (optional)",
+    "generateRandomColors": "Generate Random Colors",
+    "colorPreview": "Preview",
+    "mobile": "Mobile",
+    "tablet": "Tablet",
+    "desktop": "Desktop",
+    "campaignPreview": "Campaign Preview",
+    "colors": {
+      "primary": "Primary Color",
+      "secondary": "Secondary Color",
+      "accent": "Accent Color",
+      "background": "Background Color",
+      "text": "Text Color"
+    },
+    "colorDescriptions": {
+      "primary": "Used for campaign titles, section headers, and important text elements",
+      "secondary": "Used for donate buttons and main action buttons",
+      "accent": "Used for progress bars, borders, and highlights",
+      "background": "Used for page background and content areas",
+      "text": "Used for main text content throughout the page"
+    },
+    "interfaceDescription": "Interface Description",
+    "interfaceDescriptionPlaceholder": "Describe how you want the interface to look",
+    "interfaceDescriptionHelp": "Description of how the interface should look (optional)",
+    "donationSettings": "Donation Settings",
+    "allowDonorMessages": "Allow donors to leave messages",
+    "allowAnonymousDonations": "Allow anonymous donations",
+    "showDonationsPublicly": "Show donations publicly"
+  },
+  "admin": {
+    "title": "Admin Panel",
+    "login": "Admin Login",
+    "password": "Admin Password",
+    "passwordPlaceholder": "Enter admin password",
+    "loginButton": "Login",
+    "logout": "Logout",
+    "invalidPassword": "Invalid admin password",
+    "users": {
+      "title": "User Management",
+      "searchPlaceholder": "Search by name or email",
+      "name": "Name",
+      "email": "Email",
+      "phone": "Phone",
+      "created": "Created",
+      "foundationStatus": "Foundation Status",
+      "actions": "Actions",
+      "approved": "Approved",
+      "pending": "Pending",
+      "approve": "Approve Foundation",
+      "unapprove": "Unapprove Foundation",
+      "noResults": "No users found",
+      "successApproved": "Successfully approved foundation status",
+      "successUnapproved": "Successfully unapproved foundation status",
+      "error": "Failed to update user status"
+    }
+  },
+  "campaignPage": {
+    "notFound": "Campaign Not Found",
+    "notFoundDesc": "The requested campaign was not found.",
+    "backToList": "Back to Campaign List",
+    "backToHome": "Back to Home",
+    "loading": "Loading campaign...",
+    "aboutTitle": "About this Campaign",
+    "recentDonations": "Recent Donations",
+    "noDonations": "No donations yet. Be the first to support this campaign!",
+    "campaignProgress": "Campaign Progress",
+    "goal": "Goal:",
+    "raised": "raised",
+    "chooseReward": "Choose Your Reward",
+    "customAmount": "Custom Amount",
+    "customAmountDesc": "Choose your own donation amount",
+    "enterAmount": "Enter amount",
+    "donateNow": "Donate Now",
+    "limited": "Limited:",
+    "startDate": "Start Date:",
+    "endDate": "End Date:",
+    "cryptoDonate": "Donate with Cryptocurrency",
+    "cryptoDesc": "Send ETH directly to this campaign's wallet:",
+    "copy": "Copy",
+    "copied": "Copied!",
+    "cryptoWarning": "Only send ETH to this address. Other cryptocurrencies may be lost forever.",
+    "important": "Important:"
+  },
+  "promotedCampaigns": {
+    "loading": "Loading featured campaigns...",
+    "badge": "Featured",
+    "title": "Featured Campaigns",
+    "subtitle": "Discover impactful campaigns making a difference in communities worldwide",
+    "viewAll": "View All Campaigns",
+    "viewCampaign": "View Campaign",
+    "raised": "raised",
+    "goal": "Goal:",
+    "complete": "complete"
+  },
+  "share": {
+    "shareCampaign": "Share this campaign",
+    "shareVideo": "Share video",
+    "shareSite": "Share CoinBFF"
+  },
+  "homeShowcase": {
+    "loading": "Loading section...",
+    "error": "This section is temporarily unavailable."
+  }
+}

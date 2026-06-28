@@ -1,0 +1,17 @@
+2025-08-24 15:04:14 - Starting daily database backup process
+2025-08-24 15:04:14 - Cleaning up old backup databases
+2025-08-24 15:04:14 - No old backup databases found
+2025-08-24 15:04:14 - ERROR: Main database 'bff_site' does not exist!
+2025-08-24 15:05:49 - Starting daily database backup process
+2025-08-24 15:05:49 - Cleaning up old backup databases
+2025-08-24 15:05:49 - No old backup databases found
+2025-08-24 15:05:49 - Creating new backup database: bffsitebackup_20250824
+2025-08-24 15:05:49 - Creating database dump: /tmp/bff_site_backup_20250824.sql
+2025-08-24 15:05:50 - Importing data into backup database: bffsitebackup_20250824
+2025-08-24 15:05:50 - SUCCESS: Database backup completed successfully
+2025-08-24 15:05:50 - Backup database created: bffsitebackup_20250824
+2025-08-24 15:05:51 - Backup contains 6 tables
+2025-08-24 15:05:51 - Cleaned up temporary dump file
+2025-08-24 15:05:51 - Current backup databases:
+2025-08-24 15:05:51 -   - bffsitebackup_20250824
+2025-08-24 15:05:51 - Backup process completed successfully

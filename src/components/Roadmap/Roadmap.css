@@ -1,0 +1,236 @@
+.roadmap {
+  padding: 100px 0;
+  background-color: var(--dark-bg);
+  color: var(--text-dark);
+  position: relative;
+  overflow: hidden;
+}
+
+.roadmap-content {
+  position: relative;
+  z-index: 2;
+}
+
+.roadmap-header {
+  text-align: center;
+  margin-bottom: 70px;
+}
+
+.roadmap-timeline {
+  max-width: 800px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 50px;
+  padding-left: 40px;
+}
+
+.timeline-item:last-child {
+  margin-bottom: 0;
+}
+
+.timeline-content {
+  background-color: var(--card-bg);
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 8px 20px var(--shadow-color);
+  border: 1px solid var(--card-border);
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.timeline-content:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px var(--shadow-color);
+  background-color: #ffffff;
+  border-color: var(--primary-color);
+}
+
+.timeline-icon {
+  position: absolute;
+  left: -30px;
+  top: 20px;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  box-shadow: 0 5px 15px var(--shadow-color);
+  z-index: 2;
+  color: white;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+.timeline-title {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+  color: var(--text-dark);
+  font-weight: 700;
+  margin-inline-start: 10px !important;
+}
+
+
+.timeline-description {
+  color: var(--text-medium);
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.timeline-status {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.status-badge {
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.status-badge.completed {
+  background-color: rgba(46, 213, 115, 0.2);
+  color: #2ed573;
+}
+
+.status-badge.in-progress {
+  background-color: rgba(85, 174, 255, 0.2);
+  color: #55aeff;
+}
+
+.status-badge.upcoming {
+  background-color: rgba(255, 168, 86, 0.2);
+  color: #ffa856;
+}
+
+.timeline-connector {
+  position: absolute;
+  top: 50px;
+  left: 20px;
+  width: 3px;
+  height: 100%;
+  background: linear-gradient(180deg, var(--primary-color) 0%, var(--secondary-color), var(--tertiary-color));
+  z-index: 1;
+  border-radius: 3px;
+}
+
+.roadmap-bg-elements {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.bg-element {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.1;
+}
+
+.element-1 {
+  width: 300px;
+  height: 300px;
+  top: -100px;
+  left: -100px;
+  background: radial-gradient(var(--primary-color), transparent 70%);
+  animation: float 15s infinite alternate ease-in-out;
+}
+
+.element-2 {
+  width: 400px;
+  height: 400px;
+  bottom: -150px;
+  right: -150px;
+  background: radial-gradient(var(--secondary-color), transparent 70%);
+  animation: float 20s infinite alternate-reverse ease-in-out;
+}
+
+.element-3 {
+  width: 200px;
+  height: 200px;
+  top: 40%;
+  right: 10%;
+  background: radial-gradient(var(--tertiary-color), transparent 70%);
+  animation: float 18s infinite alternate ease-in-out;
+}
+
+@keyframes float {
+  0% {
+    transform: translate(0, 0) scale(1);
+  }
+  100% {
+    transform: translate(20px, 20px) scale(1.1);
+  }
+}
+
+/* RTL Support */
+[dir="rtl"] .timeline-item {
+  padding-left: 0;
+  padding-right: 40px;
+}
+
+[dir="rtl"] .timeline-icon {
+  left: auto;
+  right: -30px;
+}
+
+[dir="rtl"] .timeline-connector {
+  left: auto;
+  right: 20px;
+}
+
+[dir="rtl"] .timeline-status {
+  justify-content: flex-start;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+  .roadmap {
+    padding: 70px 0;
+  }
+  
+  .timeline-item {
+    padding-left: 30px;
+  }
+  
+  .timeline-icon {
+    width: 50px;
+    height: 50px;
+    left: -25px;
+    font-size: 20px;
+  }
+  
+  .timeline-connector {
+    left: 15px;
+  }
+  
+  .timeline-content {
+    padding: 20px;
+  }
+  
+  .timeline-title {
+    font-size: 1.2rem;    
+  }
+  
+  [dir="rtl"] .timeline-item {
+    padding-right: 30px;
+    
+  }
+  
+  [dir="rtl"] .timeline-icon {
+    right: -25px;
+  }
+  
+  [dir="rtl"] .timeline-connector {
+    right: 15px;
+  }
+}

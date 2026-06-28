@@ -1,0 +1,375 @@
+.donation-form-container {
+  background-color: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border-top: 4px solid var(--accent-color, #2ea7ff);
+  margin-top: 1.5rem;
+  color: #0f172a !important; /* Ensuring text is dark on white background */
+}
+
+.donation-form-container label,
+.donation-form-container .checkbox-group label {
+  color: #0f172a !important;
+}
+
+.donation-form-container input::placeholder,
+.donation-form-container textarea::placeholder {
+  color: #0f172a !important;
+}
+
+.donation-form-container h3 {
+  font-size: 1.4rem;
+  margin-bottom: 1.5rem;
+  color: var(--primary-color, #2ea7ff);
+  text-align: center;
+}
+
+.selected-reward-banner {
+  padding: 1rem;
+  border-radius: 6px;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  border: 1px solid;
+  border-color: inherit;
+}
+
+.selected-reward-banner p {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.selected-reward-banner strong {
+  font-weight: 600;
+}
+
+.donation-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-group label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 500;
+  color: #0f172a !important;
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 0.75rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 4px;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+  color: #0f172a; /* Ensuring input text is dark */
+  background-color: white;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--primary-color, #2ea7ff);
+}
+
+.form-group input.error,
+.form-group textarea.error {
+  border-color: #2ea7ff;
+}
+
+.error-message {
+  color: #2ea7ff;
+  font-size: 0.875rem;
+  margin-top: 0.25rem;
+}
+
+.submit-error {
+  text-align: center;
+  padding: 0.5rem;
+  background-color: rgba(46, 167, 255, 0.1);
+  border-radius: 4px;
+  margin-bottom: 0.5rem;
+}
+
+.checkbox-group {
+  flex-direction: row;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.checkbox-group input[type="checkbox"] {
+  width: 1.25rem;
+  height: 1.25rem;
+  cursor: pointer;
+}
+
+.checkbox-group label {
+  cursor: pointer;
+  color: #0f172a !important;
+}
+
+.amount-presets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.amount-preset {
+  flex: 1;
+  min-width: 60px;
+  padding: 0.5rem;
+  border: 1px solid var(--primary-color, #2ea7ff);
+  border-radius: 4px;
+  background-color: transparent;
+  color: var(--primary-color, #2ea7ff);
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.amount-preset:hover {
+  background-color: rgba(46, 167, 255, 0.1);
+}
+
+.amount-preset.active {
+  background-color: var(--primary-color, #2ea7ff);
+  color: white;
+}
+
+.submit-button {
+  padding: 0.75rem;
+  background-color: var(--secondary-color, #0f172a);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  margin-top: 0.5rem;
+}
+
+.submit-button:hover {
+  background-color: var(--primary-color, #2ea7ff);
+}
+
+.submit-button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.donation-success {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+.success-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  background-color: #2ea7ff;
+  color: white;
+  border-radius: 50%;
+  margin-bottom: 1rem;
+}
+
+.success-icon svg {
+  width: 30px;
+  height: 30px;
+}
+
+.donation-success h4 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+  color: #2ea7ff;
+}
+
+.donation-success p {
+  color: #0f172a;
+}
+
+/* Payment Modal Styles */
+.payment-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 1rem;
+}
+
+.payment-modal {
+  background: white;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 900px;
+  height: 90vh;
+  max-height: 700px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+}
+
+.payment-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem;
+  border-bottom: 1px solid #e2e8f0;
+  background-color: #f8fafc;
+}
+
+.payment-modal-header h3 {
+  margin: 0;
+  color: #2d3748;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.close-button {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  color: #718096;
+  cursor: pointer;
+  padding: 0.25rem;
+  border-radius: 4px;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.close-button:hover {
+  color: #2d3748;
+  background-color: #e2e8f0;
+}
+
+.payment-iframe-container {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+}
+
+.payment-iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  background-color: white;
+}
+
+.payment-modal-footer {
+  display: flex;
+  gap: 1rem;
+  padding: 1.5rem;
+  border-top: 1px solid #e2e8f0;
+  background-color: #f8fafc;
+  justify-content: center;
+}
+
+.payment-complete-button,
+.payment-cancel-button {
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  min-width: 140px;
+}
+
+.payment-complete-button {
+  background-color: #48bb78;
+  color: white;
+}
+
+.payment-complete-button:hover {
+  background-color: #38a169;
+  transform: translateY(-1px);
+}
+
+.payment-cancel-button {
+  background-color: #e2e8f0;
+  color: #4a5568;
+  border: 1px solid #cbd5e0;
+}
+
+.payment-cancel-button:hover {
+  background-color: #edf2f7;
+  border-color: #a0aec0;
+}
+
+/* RTL Support */
+[dir="rtl"] .form-group label,
+[dir="rtl"] .checkbox-group {
+  flex-direction: row-reverse;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+  .payment-modal {
+    margin: 0.5rem;
+    height: 95vh;
+    max-height: none;
+  }
+  
+  .payment-modal-header,
+  .payment-modal-footer {
+    padding: 1rem;
+  }
+  
+  .payment-modal-footer {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  
+  .payment-complete-button,
+  .payment-cancel-button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .amount-presets {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  
+  .amount-preset {
+    padding: 0.4rem;
+    font-size: 0.9rem;
+  }
+  
+  .payment-modal-overlay {
+    padding: 0.5rem;
+  }
+  
+  .payment-modal {
+    margin: 0;
+    border-radius: 8px;
+  }
+  
+  .payment-modal-header h3 {
+    font-size: 1.1rem;
+  }
+}

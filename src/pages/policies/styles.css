@@ -1,0 +1,49 @@
+.policy-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  min-height: 70vh;
+}
+
+.policy-title {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  color: var(--primary-color, #0066cc);
+  text-align: center;
+}
+
+.policy-content {
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  padding: 2rem;
+}
+
+.policy-section {
+  margin-bottom: 2rem;
+}
+
+.policy-section:last-child {
+  margin-bottom: 0;
+}
+
+.policy-section h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: var(--secondary-color, #333);
+}
+
+.policy-section p {
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+@media (max-width: 768px) {
+  .policy-title {
+    font-size: 2rem;
+  }
+  
+  .policy-content {
+    padding: 1.5rem;
+  }
+}

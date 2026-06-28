@@ -1,0 +1,160 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id              String      @id @default(cuid())
+  firstName       String
+  lastName        String
+  email           String      @unique
+  isFundation     Boolean     @default(false)
+  phone           String?
+  password        String
+  walletAddress   String?     // Ethereum wallet address from wallet.coinbff.com
+  walletUsername  String?     // Username on wallet.coinbff.com for creating additional wallets
+  resetToken      String?     // Password reset token
+  resetTokenExpires DateTime? // Token expiration time
+  createdAt       DateTime    @default(now())
+  updatedAt       DateTime    @updatedAt
+  campaigns       Campaign[]      // Relation to campaigns created by this user
+  donations       Donation[]      // Relation to donations made by this user
+  contacts        Contact[]       // Relation to contacts owned by this user
+  whatsappSession WhatsAppSession? // One-to-one relation to WhatsApp session
+}
+
+model Campaign {
+  id                    String      @id @default(cuid())
+  name                  String      // Campaign name
+  shortDescription      String      // Short description (~150 chars)
+  longDescription       String       @db.LongText // Long description / background story
+  financialGoal         Float       // Financial goal amount
+  startDate             DateTime    // Campaign start date
+  endDate               DateTime    // Campaign end date
+  autoCompleteOnGoal    Boolean     @default(false)  // Whether campaign ends automatically when goal is reached
+  
+  // Graphic details
+  mainImage             String      // URL to main campaign image
+  imageGallery          String?     // JSON string containing URLs to gallery images (optional)
+  videoUrl              String?     // URL to campaign video (YouTube/Vimeo) or file
+  colorPalette          String?     // JSON string containing color palette for the landing page
+  interfaceDescription  String?     // Description of how the interface should look
+  
+  // Creator details
+  creatorId             String      // Foreign key to User
+  creator               User        @relation(fields: [creatorId], references: [id])
+  
+  // Charity information
+  isRegisteredCharity   Boolean     @default(false)  // Whether creator represents a registered charity
+  charityInfo           CharityInfo? // Relation to charity information if applicable
+  
+  // Payment settings
+  paymentUrl            String?     // URL for processing donations/payments
+  walletAddress         String?     // Ethereum wallet address for receiving donations
+  mosadID            String?     // Nedarim Mosad ID for iframe payments
+  apiValid           String?     // Nedarim ApiValid token for iframe payments
+  currency           String      @default("ILS") // Campaign currency (ILS, USD, EUR)
+  
+  // Campaign settings
+  allowDonorMessages    Boolean     @default(true)   // Allow donors to leave messages
+  allowAnonymousDonations Boolean    @default(true)   // Allow anonymous donations
+  showDonationsPublicly Boolean     @default(true)   // Show donations publicly
+  promotedToHome        Boolean     @default(false)  // Whether campaign is promoted on home page
+  
+  // Relations
+  donations             Donation[]      // Relation to donations for this campaign
+  contacts              Contact[]       // Relation to contacts associated with this campaign
+  
+  createdAt             DateTime    @default(now())
+  updatedAt             DateTime    @updatedAt
+}
+
+model CharityInfo {
+  id                String    @id @default(cuid())
+  campaignId        String    @unique  // One-to-one relation with Campaign
+  campaign          Campaign  @relation(fields: [campaignId], references: [id])
+  charityName       String    // Name of the charity
+  charityNumber     String    // Registration number of the charity
+  managementApprovalDocument String  // URL to PDF of management approval document
+  createdAt         DateTime  @default(now())
+  updatedAt         DateTime  @updatedAt
+}
+
+
+
+model Donation {
+  id              String          @id @default(cuid())
+  campaignId      String          // Foreign key to Campaign
+  campaign        Campaign        @relation(fields: [campaignId], references: [id])
+  donorId         String?         // Foreign key to User (null if anonymous)
+  donor           User?           @relation(fields: [donorId], references: [id])
+  amount          Float           // Donation amount
+  isAnonymous     Boolean         @default(false)  // Whether donation is anonymous
+  isFake          Boolean         @default(false)  // Whether this is a fake/placeholder donation for display
+  message         String?         // Optional message from donor
+  donorName       String?         // Name if donation is not tied to a user account
+  donorEmail      String?         // Email if donation is not tied to a user account
+  donorPhone      String?         // Phone if donation is not tied to a user account
+  paymentStatus   String          // Status of payment (e.g., "pending", "completed", "failed")
+  paymentMethod   String?         // Method of payment
+  paymentReference String?        // Reference number for payment
+  transactionId   String?         // Nedarim transaction ID
+  failureReason   String?         // Reason for payment failure
+  nedarimCallback String?         // Raw Nedarim callback data (JSON)
+  createdAt       DateTime        @default(now())
+  updatedAt       DateTime        @updatedAt
+}
+
+model Update {
+  id          String    @id @default(cuid())
+  title       String    // Update title
+  content     String    // Update content/description
+  type        String    @default("general") // Type of update (general, announcement, feature, etc.)
+  isActive    Boolean   @default(true)  // Whether update is visible
+  priority    Int       @default(0)     // Priority for ordering (higher numbers shown first)
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+}
+
+model Contact {
+  id          String       @id @default(cuid())
+  firstName   String       // Contact first name
+  lastName    String       // Contact last name
+  phone       String       // Contact phone number
+  userId      String       // Foreign key to User who owns this contact
+  user        User         @relation(fields: [userId], references: [id])
+  campaignId  String?      // Optional foreign key to Campaign
+  campaign    Campaign?    @relation(fields: [campaignId], references: [id])
+  email       String?      // Optional contact email
+  tags        ContactTag[] // Relation to contact tags
+  createdAt   DateTime     @default(now())
+  updatedAt   DateTime     @updatedAt
+}
+
+model ContactTag {
+  id        String   @id @default(cuid())
+  contactId String   // Foreign key to Contact
+  contact   Contact  @relation(fields: [contactId], references: [id])
+  title     String   // Tag title
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model WhatsAppSession {
+  id          String   @id @default(cuid())
+  userId      String   @unique // One-to-one relation with User
+  user        User     @relation(fields: [userId], references: [id])
+  sessionData String?  // WhatsApp session data (nullable)
+  isActive    Boolean  @default(false) // Whether session is active
+  lastQR      String?  // Last QR code data (nullable)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+

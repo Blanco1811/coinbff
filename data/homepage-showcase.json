@@ -1,0 +1,34 @@
+{
+  "title": "Your Fundraising Platform",
+  "subtitle": "Create campaigns, rally your community, and raise funds for the causes that matter most — with full transparency and trust built in.",
+  "badge": "How CoinBFF Works",
+  "marketingBadge": "Marketing Tools",
+  "marketingTitle": "Marketing Tools That Work For You",
+  "marketingSubtitle": "Boost your campaign's reach with built-in marketing tools — from social sharing and referral links to email templates and analytics dashboards. Everything you need to spread the word and maximize donations, all in one place.",
+  "items": [
+    {
+      "id": "item-1",
+      "title": "What We Do",
+      "content": "CoinBFF makes it easy for anyone to launch a fundraising campaign with clear goals, a compelling story, and real-time progress tracking. For more details: https://wa.me/972556888870",
+      "label": "About CoinBFF",
+      "isActive": true,
+      "priority": 30
+    },
+    {
+      "id": "item-2",
+      "title": "For Donors",
+      "content": "Support causes you believe in, follow campaign progress in real time, and donate with confidence knowing exactly where your money goes. For more details: https://wa.me/972556888870",
+      "label": "Donors",
+      "isActive": true,
+      "priority": 20
+    },
+    {
+      "id": "item-3",
+      "title": "For Campaign Creators",
+      "content": "Whether you're a charity, community group, or individual — set up your campaign in minutes, share your story, and reach supporters worldwide. We handle the rest. https://wa.me/972556888870",
+      "label": "Creators",
+      "isActive": true,
+      "priority": 10
+    }
+  ]
+}

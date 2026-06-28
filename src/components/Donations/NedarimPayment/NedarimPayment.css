@@ -1,0 +1,271 @@
+.nedarim-payment-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.nedarim-payment-modal {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+  width: 100%;
+  max-width: 800px;
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.nedarim-payment-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  border-bottom: 1px solid #e2e8f0;
+  background: #f8fafc;
+}
+
+.nedarim-payment-header h3 {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.close-button {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: #64748b;
+  padding: 4px;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.close-button:hover {
+  background-color: #e2e8f0;
+  color: #475569;
+}
+
+.nedarim-payment-content {
+  flex: 1;
+  position: relative;
+  min-height: 500px;
+  display: flex;
+  flex-direction: column;
+  overflow: auto;
+}
+
+.nedarim-loading {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  z-index: 2;
+}
+
+.nedarim-loading .spinner {
+  font-size: 2rem;
+  color: #3b82f6;
+  animation: spin 1s linear infinite;
+  margin-bottom: 16px;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.nedarim-loading p {
+  color: #64748b;
+  font-size: 1rem;
+  margin: 0;
+}
+
+.nedarim-error {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  padding: 40px;
+  text-align: center;
+  z-index: 2;
+}
+
+.nedarim-error h4 {
+  color: #dc2626;
+  font-size: 1.25rem;
+  margin-bottom: 12px;
+}
+
+.nedarim-error p {
+  color: #64748b;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.nedarim-error button {
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.nedarim-error button:hover {
+  background-color: #2563eb;
+}
+
+.nedarim-iframe {
+  width: 100%;
+  min-height: 500px;
+  height: auto;
+  border: none;
+  flex: 1;
+  transition: height 0.3s ease;
+}
+
+.nedarim-payment-footer {
+  padding: 20px;
+  border-top: 1px solid #e2e8f0;
+  background: #f8fafc;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  bottom: 0;
+}
+
+.payment-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.payment-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.pay-button {
+  background-color: #3b82f6;
+  color: #ffffff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.05s ease;
+}
+
+.pay-button:hover {
+  background-color: #2563eb;
+}
+
+.pay-button:active {
+  transform: translateY(1px);
+}
+
+.pay-button[disabled],
+.pay-button[aria-disabled="true"] {
+  background-color: #94a3b8;
+  cursor: not-allowed;
+}
+
+.payment-info p {
+  margin: 0;
+  color: #475569;
+  font-size: 0.9rem;
+}
+
+.payment-info strong {
+  color: #1e293b;
+  font-weight: 600;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .nedarim-payment-overlay {
+    padding: 10px;
+  }
+
+  .nedarim-payment-modal {
+    max-width: 100%;
+    max-height: 95vh;
+  }
+
+  .nedarim-payment-header {
+    padding: 15px;
+  }
+
+  .nedarim-payment-header h3 {
+    font-size: 1.1rem;
+  }
+
+  .nedarim-iframe {
+    height: 400px;
+  }
+
+  .nedarim-payment-footer {
+    padding: 15px;
+    flex-direction: column;
+    gap: 12px;
+    padding-bottom: calc(15px + env(safe-area-inset-bottom));
+  }
+
+  .payment-info {
+    gap: 6px;
+  }
+
+  .payment-actions {
+    width: 100%;
+  }
+
+  .pay-button {
+    width: 100%;
+    padding: 14px 18px;
+    font-size: 1rem;
+    border-radius: 10px;
+  }
+
+  .payment-info p {
+    font-size: 0.85rem;
+  }
+}
+
+/* RTL support for Hebrew */
+[dir="rtl"] .nedarim-payment-header {
+  direction: rtl;
+}
+
+[dir="rtl"] .payment-info {
+  direction: rtl;
+  text-align: right;
+}

@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Livre Blanc CoinBFF</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.3/font/bootstrap-icons.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f8f9fa;
+            color: #333;
+        }
+        .hero-section {
+            background: linear-gradient(135deg, #007bff 0%, #0056b3 100%);
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+            border-bottom: 5px solid #ffc107;
+        }
+        .hero-section h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            font-weight: bold;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        .hero-section .lead {
+            font-size: 1.3rem;
+            margin-bottom: 0;
+        }
+        .section-title {
+            margin-top: 50px;
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #007bff;
+            color: #0056b3;
+            font-weight: bold;
+            font-size: 2.2rem;
+        }
+        .section-title i {
+            margin-right: 15px;
+            color: #007bff;
+        }
+        .card {
+            margin-bottom: 25px;
+            box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+            border: none;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 24px rgba(0,0,0,0.2);
+        }
+        .card-header {
+            background-color: #007bff;
+            color: white;
+            font-weight: bold;
+            font-size: 1.1rem;
+            padding: 0.75rem 1.25rem;
+        }
+        .card-header i {
+            margin-right: 8px;
+        }
+        .list-group-item {
+            border-left: 4px solid #007bff;
+            padding-left: 15px;
+            margin-bottom: 5px;
+            background-color: #fff;
+        }
+        .accordion-button {
+            font-weight: bold;
+            color: #0056b3;
+        }
+        .accordion-button:not(.collapsed) {
+            background-color: #e7f1ff;
+            color: #0056b3;
+        }
+        .accordion-button i {
+            margin-right: 10px;
+        }
+        .tokenomics-distribution .progress {
+            height: 25px;
+            font-size: 0.9rem;
+            margin-top: 5px;
+        }
+         .tokenomics-distribution strong {
+            color: #0056b3;
+        }
+        .feature-item, .use-case-item .card-body {
+            text-align: center;
+            padding: 25px;
+        }
+        .icon-lg {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            color: #007bff;
+        }
+        .roadmap-phase .card-header {
+            font-size: 1rem;
+        }
+        .roadmap-phase .card {
+             height: 100%;
+        }
+        .disclaimer {
+            margin-top: 60px;
+            padding: 25px;
+            background-color: #fff3cd;
+            border-left: 6px solid #ffc107;
+            font-size: 0.95rem;
+            color: #664d03;
+        }
+        footer {
+            text-align: center;
+            padding: 25px 0;
+            background-color: #343a40;
+            color: white;
+            margin-top: 50px;
+        }
+        .nav-pills .nav-link {
+            color: #007bff;
+        }
+        .nav-pills .nav-link.active {
+            background-color: #007bff;
+        }
+        #sidebar {
+            position: sticky;
+            top: 20px;
+            height: calc(100vh - 40px);
+            overflow-y: auto;
+        }
+        .content-section {
+            padding-top: 70px;
+            margin-top: -70px;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="hero-section">
+        <div class="container">
+            <i class="bi bi-file-earmark-text" style="font-size: 4.5rem; color: white; margin-bottom:15px;"></i>
+            <h1>Livre Blanc CoinBFF</h1>
+            <p class="lead">Donner aux communautés les moyens de collecter des fonds avec transparence et confiance.</p>
+        </div>
+    </header>
+
+    <div class="container-fluid mt-4">
+        <div class="row">
+            <nav id="sidebar" class="col-md-3 col-lg-2 d-md-block bg-light sidebar collapse">
+                <div class="position-sticky pt-3">
+                    <h5 class="sidebar-heading d-flex justify-content-between align-items-center px-3 mt-4 mb-1 text-muted">
+                        <span>Navigation</span>
+                    </h5>
+                    <ul class="nav nav-pills flex-column">
+                        <li class="nav-item"><a class="nav-link active" href="#executive-summary">Résumé Exécutif</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#introduction">1. Introduction</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#what-is-coinbff">2. Qu'est-ce que CoinBFF ?</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#how-it-works">3. Comment ça marche</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#tokenomics">4. Token BFFS</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#key-features">5. Fonctionnalités Clés</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#marketing-tools">6. Outils Marketing</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#use-cases">7. Cas d'Utilisation</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#roadmap">8. Feuille de Route</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#team-vision">9. Mission et Vision</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#conclusion">10. Conclusion</a></li>
+                    </ul>
+                </div>
+            </nav>
+
+            <main class="col-md-9 ms-sm-auto col-lg-10 px-md-4" data-bs-spy="scroll" data-bs-target="#sidebar" data-bs-offset="0" tabindex="0">
+
+                <section id="executive-summary" class="content-section">
+                    <h2 class="section-title"><i class="bi bi-card-text"></i>Résumé Exécutif</h2>
+                    <p>CoinBFF est une plateforme de collecte de fonds qui permet aux individus, aux associations et aux communautés de créer des campagnes et de récolter des fonds pour les causes qui leur tiennent à cœur. Nos outils facilitent le partage de votre histoire, la mobilisation de soutiens et le suivi de chaque don en toute transparence. Le token BFFS soutient l'écosystème en récompensant les donateurs et en permettant à la communauté de décider quelles campagnes reçoivent un soutien supplémentaire de la plateforme.</p>
+                </section>
+
+                <section id="introduction" class="content-section">
+                    <h2 class="section-title"><i class="bi bi-lightbulb"></i>1. Introduction</h2>
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <div class="card">
+                                <div class="card-header"><i class="bi bi-exclamation-triangle-fill"></i> 1.1 Le Défi</div>
+                                <div class="card-body">
+                                    <p>La collecte de fonds traditionnelle fait face à plusieurs défis :</p>
+                                    <ul class="list-group list-group-flush">
+                                        <li class="list-group-item">Manque de transparence dans l'utilisation des dons</li>
+                                        <li class="list-group-item">Processus de création de campagne complexes et chronophages</li>
+                                        <li class="list-group-item">Outils limités pour atteindre les soutiens potentiels</li>
+                                        <li class="list-group-item">Problèmes de confiance entre donateurs et créateurs de campagnes</li>
+                                        <li class="list-group-item">Incitations minimales pour des dons soutenus et réguliers</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="card">
+                                <div class="card-header"><i class="bi bi-check2-circle"></i> 1.2 Notre Solution</div>
+                                <div class="card-body">
+                                    <p>CoinBFF relève ces défis avec une plateforme qui :</p>
+                                    <ul class="list-group list-group-flush">
+                                        <li class="list-group-item">Offre une transparence totale — les donateurs voient exactement où va leur argent</li>
+                                        <li class="list-group-item">Rend la création de campagne facile, avec des outils intuitifs et une mise en place en quelques minutes</li>
+                                        <li class="list-group-item">Inclut des outils marketing intégrés comme le partage social, les liens de parrainage et les analyses</li>
+                                        <li class="list-group-item">Bâtit la confiance grâce au suivi en temps réel et aux campagnes vérifiées</li>
+                                        <li class="list-group-item">Récompense les donateurs avec des tokens BFFS, encourageant une générosité continue</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="what-is-coinbff" class="content-section">
+                    <h2 class="section-title"><i class="bi bi-patch-question-fill"></i>2. Qu'est-ce que CoinBFF ?</h2>
+                    <p>CoinBFF est une plateforme de collecte de fonds qui permet aux individus, aux associations et aux communautés de créer des campagnes et de récolter des fonds pour les causes qui leur tiennent à cœur. Que vous financiez un projet communautaire, souteniez une association caritative ou aidiez une personne dans le besoin — CoinBFF vous donne les outils pour y parvenir.</p>
+                    <p>Notre plateforme combine facilité d'utilisation et transparence totale. Les créateurs de campagnes peuvent configurer leurs campagnes en quelques minutes, partager leur histoire avec un public mondial et suivre chaque don en temps réel. Les donateurs peuvent parcourir les campagnes, suivre les progrès et donner en toute confiance en sachant exactement où vont leurs contributions.</p>
+                </section>
+
+                <section id="how-it-works" class="content-section">
+                    <h2 class="section-title"><i class="bi bi-gear-fill"></i>3. Comment ça marche</h2>
+                    <div class="row">
+                        <div class="col-lg-4 mb-4">
+                            <div class="card h-100">
+                                <div class="card-header"><i class="bi bi-info-circle-fill"></i> Ce que nous faisons</div>
+                                <div class="card-body">
+                                    <p>CoinBFF permet à quiconque de lancer facilement une campagne de collecte de fonds avec des objectifs clairs, une histoire convaincante et un suivi des progrès en temps réel. Nous fournissons les outils et la plateforme — vous fournissez la cause.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-4 mb-4">
+                            <div class="card h-100">
+                                <div class="card-header"><i class="bi bi-heart-fill"></i> Pour les donateurs</div>
+                                <div class="card-body">
+                                    <p>Soutenez les causes qui vous tiennent à cœur, suivez l'avancement des campagnes en temps réel et donnez en toute confiance en sachant exactement où va votre argent. Chaque don est suivi et visible.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-4 mb-4">
+                            <div class="card h-100">
+                                <div class="card-header"><i class="bi bi-megaphone-fill"></i> Pour les créateurs de campagnes</div>
+                                <div class="card-body">
+                                    <p>Que vous soyez une association, un groupe communautaire ou un particulier — créez votre campagne en quelques minutes, partagez votre histoire et touchez des soutiens dans le monde entier. Nous nous occupons du reste.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="tokenomics" class="content-section">
+                    <h2 class="section-title"><i class="bi bi-coin"></i>4. Token BFFS</h2>
+                    <p>Le token BFFS est un élément modeste mais significatif de l'écosystème CoinBFF. Il soutient la plateforme en récompensant les donateurs, en finançant les campagnes et en permettant à la communauté d'avoir une voix dans les décisions de la plateforme.</p>
+                    <div class="row">
+                        <div class="col-lg-7">
+                            <div class="card">
+                                <div class="card-header"><i class="bi bi-pie-chart-fill"></i> 4.1 Distribution des Tokens</div>
+                                <div class="card-body tokenomics-distribution">
+                                    <p>L'offre totale de tokens BFFS est fixée à 21 000 000, répartie comme suit :</p>
+                                    <div><strong>Founder long term allocation:</strong> 30% (6 300 000 BFFS) <div class="progress mt-1"><div class="progress-bar bg-warning" role="progressbar" style="width: 30%;" aria-valuenow="30" aria-valuemin="0" aria-valuemax="100">30%</div></div></div>
+                                    <div class="mt-3"><strong>Founder operational allocation:</strong> 18% (3 780 000 BFFS) <div class="progress mt-1"><div class="progress-bar bg-warning" role="progressbar" style="width: 18%;" aria-valuenow="18" aria-valuemin="0" aria-valuemax="100">18%</div></div></div>
+                                    <div class="mt-2"><strong>Récompenses aux donateurs :</strong> 22% (4 620 000 BFFS) <div class="progress mt-1"><div class="progress-bar" role="progressbar" style="width: 22%;" aria-valuenow="22" aria-valuemin="0" aria-valuemax="100">22%</div></div></div>
+                                    <div class="mt-2"><strong>Financement des campagnes :</strong> 12% (2 520 000 BFFS) <div class="progress mt-1"><div class="progress-bar bg-success" role="progressbar" style="width: 12%;" aria-valuenow="12" aria-valuemin="0" aria-valuemax="100">12%</div></div></div>
+                                    <div class="mt-2"><strong>Développement de la plateforme :</strong> 10% (2 100 000 BFFS) <div class="progress mt-1"><div class="progress-bar bg-info" role="progressbar" style="width: 10%;" aria-valuenow="10" aria-valuemin="0" aria-valuemax="100">10%</div></div></div>
+                                    <div class="mt-2"><strong>Équipe :</strong> 5% (1 050 000 BFFS) <div class="progress mt-1"><div class="progress-bar bg-warning text-dark" role="progressbar" style="width: 5%;" aria-valuenow="5" aria-valuemin="0" aria-valuemax="100">5%</div></div></div>
+                                    <div class="mt-2"><strong>Réserve :</strong> 3% (630 000 BFFS) <div class="progress mt-1"><div class="progress-bar bg-danger" role="progressbar" style="width: 3%;" aria-valuenow="3" aria-valuemin="0" aria-valuemax="100">3%</div></div></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-5">
+                            <div class="card">
+                                <div class="card-header"><i class="bi bi-gear-wide-connected"></i> 4.2 Comment fonctionne le token</div>
+                                <div class="card-body">
+                                    <p>Le token BFFS soutient l'écosystème CoinBFF de trois façons principales :</p>
+                                    <ol>
+                                        <li><strong>Don intégré :</strong> Une partie de chaque transaction BFFS est automatiquement dirigée vers les campagnes actives sur la plateforme</li>
+                                        <li><strong>Récompenses pour les donateurs :</strong> Les donateurs actifs gagnent des récompenses BFFS — plus vous donnez, plus vous gagnez</li>
+                                        <li><strong>Voix de la communauté :</strong> Les détenteurs de BFFS aident à décider quelles campagnes reçoivent un soutien supplémentaire de la plateforme grâce au vote communautaire</li>
+                                    </ol>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="key-features" class="content-section">
+                    <h2 class="section-title"><i class="bi bi-stars"></i>5. Fonctionnalités Clés</h2>
+                    <div class="row">
+                        <div class="col-md-6 col-lg-3 mb-4">
+                            <div class="card feature-item h-100">
+                                <div class="card-body">
+                                    <i class="bi bi-eye-fill icon-lg"></i>
+                                    <h4>5.1 Transparence Totale</h4>
+                                    <p>Suivez chaque don en temps réel. Les donateurs et les créateurs de campagnes ont une visibilité complète sur la destination des fonds, garantissant responsabilité et confiance.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-3 mb-4">
+                            <div class="card feature-item h-100">
+                                <div class="card-body">
+                                    <i class="bi bi-rocket-takeoff-fill icon-lg"></i>
+                                    <h4>5.2 Création de campagne facile</h4>
+                                    <p>Configurez votre campagne en quelques minutes avec des outils intuitifs. Ajoutez votre histoire, définissez votre objectif, téléchargez des images et commencez à collecter des fonds immédiatement.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-3 mb-4">
+                            <div class="card feature-item h-100">
+                                <div class="card-body">
+                                    <i class="bi bi-people-fill icon-lg"></i>
+                                    <h4>5.3 Communauté Dynamique</h4>
+                                    <p>Rejoignez des milliers de créateurs de campagnes et de donateurs qui font la différence. Partagez des campagnes, soutenez-vous mutuellement et faites partie d'une communauté engagée pour un changement positif.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-3 mb-4">
+                            <div class="card feature-item h-100">
+                                <div class="card-body">
+                                    <i class="bi bi-shield-check icon-lg"></i>
+                                    <h4>5.4 Dons Sécurisés</h4>
+                                    <p>Une sécurité aux normes de l'industrie protège chaque transaction. Donnez en toute confiance en utilisant les paiements traditionnels ou les crypto-monnaies.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="marketing-tools" class="content-section">
+                    <h2 class="section-title"><i class="bi bi-megaphone-fill"></i>6. Outils Marketing</h2>
+                    <p>Augmentez la portée de votre campagne grâce à des outils marketing intégrés — du partage social et des liens de parrainage aux modèles d'e-mails et tableaux de bord analytiques. Tout ce dont vous avez besoin pour faire passer le mot et maximiser les dons, au même endroit.</p>
+                    <div class="row mt-4">
+                        <div class="col-md-6 col-lg-3 mb-4">
+                            <div class="card feature-item h-100">
+                                <div class="card-body">
+                                    <i class="bi bi-share-fill icon-lg"></i>
+                                    <h4>Partage Social</h4>
+                                    <p>Partagez votre campagne sur les réseaux sociaux en un clic. Boutons de partage intégrés pour Facebook, Twitter, WhatsApp et bien plus.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-3 mb-4">
+                            <div class="card feature-item h-100">
+                                <div class="card-body">
+                                    <i class="bi bi-link-45deg icon-lg"></i>
+                                    <h4>Liens de Parrainage</h4>
+                                    <p>Générez des liens de parrainage uniques pour suivre qui partage votre campagne et quels canaux génèrent le plus de dons.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-3 mb-4">
+                            <div class="card feature-item h-100">
+                                <div class="card-body">
+                                    <i class="bi bi-envelope-fill icon-lg"></i>
+                                    <h4>Modèles d'E-mails</h4>
+                                    <p>Des modèles d'e-mails prêts à l'emploi facilitent la communication avec votre réseau et tiennent vos soutiens informés de l'avancement de votre campagne.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-3 mb-4">
+                            <div class="card feature-item h-100">
+                                <div class="card-body">
+                                    <i class="bi bi-graph-up icon-lg"></i>
+                                    <h4>Tableau de Bord Analytique</h4>
+                                    <p>Suivez les performances de votre campagne avec des analyses en temps réel. Consultez les tendances des dons, les statistiques de visiteurs et les métriques de partage en un coup d'œil.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="use-cases" class="content-section">
+                    <h2 class="section-title"><i class="bi bi-briefcase-fill"></i>7. Cas d'Utilisation</h2>
+                    <div class="row">
+                        <div class="col-lg-4 mb-4">
+                            <div class="card use-case-item h-100">
+                                <div class="card-body">
+                                    <i class="bi bi-person-heart icon-lg"></i>
+                                    <h4 class="card-title">7.1 Collectes Individuelles</h4>
+                                    <ul class="list-unstyled text-start mt-3">
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>Lancez une campagne personnelle en quelques minutes</li>
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>Partagez votre histoire avec un public mondial</li>
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>Suivez les dons en temps réel</li>
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>Utilisez les outils marketing intégrés pour élargir votre portée</li>
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>Tenez vos soutiens informés avec des publications de campagne</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-4 mb-4">
+                            <div class="card use-case-item h-100">
+                                <div class="card-body">
+                                    <i class="bi bi-bank2 icon-lg"></i>
+                                    <h4 class="card-title">7.2 Associations et Œuvres Caritatives</h4>
+                                     <ul class="list-unstyled text-start mt-3">
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>Créez des campagnes caritatives vérifiées</li>
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>Démontrez une transparence totale aux donateurs</li>
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>Recevez des fonds directement et efficacement</li>
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>Engagez une communauté de soutiens</li>
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>Accédez aux analyses et aux informations de campagne</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-4 mb-4">
+                            <div class="card use-case-item h-100">
+                                <div class="card-body">
+                                    <i class="bi bi-people-fill icon-lg"></i>
+                                    <h4 class="card-title">7.3 Groupes Communautaires</h4>
+                                    <ul class="list-unstyled text-start mt-3">
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>Rassemblez votre communauté autour d'une cause commune</li>
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>Définissez des objectifs et des jalons de collecte clairs</li>
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>Partagez les progrès avec tous les membres</li>
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>Bâtissez la confiance grâce au suivi transparent des fonds</li>
+                                        <li><i class="bi bi-check-circle-fill text-success me-2"></i>Célébrez les réussites ensemble</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="roadmap" class="content-section">
+                    <h2 class="section-title"><i class="bi bi-signpost-split-fill"></i>8. Feuille de Route</h2>
+                    <div class="row">
+                        <div class="col-md-6 col-lg-3 mb-4 roadmap-phase">
+                            <div class="card">
+                                <div class="card-header bg-success text-white"><i class="bi bi-check-circle-fill me-2"></i>Phase 1 : Lancement de la plateforme</div>
+                                <div class="card-body">
+                                    <ul>
+                                        <li>Outils de création de campagne</li>
+                                        <li>Système de dons</li>
+                                        <li>Lancement de la communauté</li>
+                                        <li>Site web et plateforme principale</li>
+                                    </ul>
+                                    <span class="badge bg-success">Terminé</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-3 mb-4 roadmap-phase">
+                            <div class="card">
+                                <div class="card-header bg-primary text-white"><i class="bi bi-arrow-repeat me-2"></i>Phase 2 : Grandir ensemble</div>
+                                <div class="card-body">
+                                    <ul>
+                                        <li>Partenariats avec des associations et des œuvres caritatives</li>
+                                        <li>Élargissement des catégories de campagnes</li>
+                                        <li>Suivi amélioré des dons</li>
+                                        <li>Intégrations de partage social</li>
+                                    </ul>
+                                    <span class="badge bg-primary">En cours</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-3 mb-4 roadmap-phase">
+                            <div class="card">
+                                <div class="card-header bg-info text-white"><i class="bi bi-calendar-event me-2"></i>Phase 3 : Expérience améliorée</div>
+                                <div class="card-body">
+                                    <ul>
+                                        <li>Application mobile</li>
+                                        <li>Programme de récompenses pour les donateurs</li>
+                                        <li>Analyses avancées des campagnes</li>
+                                        <li>Outils de marketing par e-mail</li>
+                                    </ul>
+                                    <span class="badge bg-info">À venir</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-3 mb-4 roadmap-phase">
+                            <div class="card">
+                                <div class="card-header bg-warning text-dark"><i class="bi bi-globe2 me-2"></i>Phase 4 : Portée Mondiale</div>
+                                <div class="card-body">
+                                    <ul>
+                                        <li>Support multilingue</li>
+                                        <li>Campagnes internationales</li>
+                                        <li>Options de paiement élargies incluant les crypto-monnaies</li>
+                                        <li>Partenariats caritatifs mondiaux</li>
+                                    </ul>
+                                    <span class="badge bg-warning text-dark">À venir</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="team-vision" class="content-section">
+                    <h2 class="section-title"><i class="bi bi-bullseye"></i>9. Mission et Vision</h2>
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <div class="card">
+                                <div class="card-header"><i class="bi bi-flag-fill"></i> 9.1 Notre Mission</div>
+                                <div class="card-body">
+                                    <p>Notre mission est de rendre la collecte de fonds accessible à tous — que vous financiez un projet communautaire, souteniez une association caritative ou aidiez une personne dans le besoin. Chaque campagne compte.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="card">
+                                <div class="card-header"><i class="bi bi-binoculars-fill"></i> 9.2 Notre Vision</div>
+                                <div class="card-body">
+                                    <p>Nous envisageons un monde où chacun peut mobiliser sa communauté pour créer un changement positif, avec une plateforme qui rend le don simple, transparent et gratifiant.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="conclusion" class="content-section">
+                    <h2 class="section-title"><i class="bi bi-check-all"></i>10. Conclusion</h2>
+                    <p>CoinBFF est plus qu'une plateforme de collecte de fonds — c'est un mouvement communautaire pour rendre le don plus facile, plus transparent et plus gratifiant. Avec des outils de campagne intuitifs, des fonctionnalités marketing intégrées et une communauté solidaire, nous donnons aux gens du monde entier les moyens de collecter des fonds pour les causes qui comptent le plus.</p>
+                    <p class="fw-bold">Rejoignez CoinBFF aujourd'hui et commencez à faire la différence — une campagne à la fois.</p>
+                </section>
+
+                <div class="disclaimer">
+                    <p class="mb-0"><strong>Avertissement :</strong> Ce livre blanc est uniquement à titre informatif et ne constitue pas un conseil financier. Le token BFFS est un token utilitaire au sein de l'écosystème CoinBFF. Vous devez effectuer vos propres recherches avant de participer.</p>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 CoinBFF. Tous droits réservés.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        const mainNav = document.body.querySelector('#sidebar');
+        if (mainNav) {
+            new bootstrap.ScrollSpy(document.body, {
+                target: '#sidebar',
+                offset: 100,
+            });
+        }
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                if (this.hash !== "") {
+                    var hash = this.hash;
+                    const targetElement = document.querySelector(hash);
+                    if(targetElement) {
+                        targetElement.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
